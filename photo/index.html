@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photography — Hasanat Kazmi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-logo" href="/photo/">HK</a>
+      <ul class="nav-links">
+        <li><a href="#landscapes">Landscapes</a></li>
+        <li><a href="#portraits">Portraits</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="https://danglingpointer.net" target="_blank" rel="noopener">Personal Site</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-text">
+      <h1>Hasanat Kazmi</h1>
+      <p class="tagline">Landscapes &amp; Portraits</p>
+    </div>
+    <div class="hero-scroll">&#8595;</div>
+  </header>
+
+  <main>
+
+    <section id="landscapes">
+      <div class="section-header">
+        <h2>Landscapes</h2>
+        <p class="section-desc">Wide open spaces, quiet light, and the patience to wait for the moment.</p>
+      </div>
+      <div class="gallery gallery--landscape">
+        <figure class="photo photo--wide">
+          <img src="https://picsum.photos/seed/ls1/1200/800" alt="Landscape 1" loading="lazy">
+        </figure>
+        <figure class="photo">
+          <img src="https://picsum.photos/seed/ls2/800/600" alt="Landscape 2" loading="lazy">
+        </figure>
+        <figure class="photo">
+          <img src="https://picsum.photos/seed/ls3/800/600" alt="Landscape 3" loading="lazy">
+        </figure>
+        <figure class="photo photo--wide">
+          <img src="https://picsum.photos/seed/ls4/1200/800" alt="Landscape 4" loading="lazy">
+        </figure>
+        <figure class="photo">
+          <img src="https://picsum.photos/seed/ls5/800/600" alt="Landscape 5" loading="lazy">
+        </figure>
+        <figure class="photo">
+          <img src="https://picsum.photos/seed/ls6/800/600" alt="Landscape 6" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section id="portraits">
+      <div class="section-header">
+        <h2>Portraits</h2>
+        <p class="section-desc">Faces that hold stories. Light that reveals character.</p>
+      </div>
+      <div class="gallery gallery--portrait">
+        <figure class="photo">
+          <img src="https://picsum.photos/seed/pt1/600/800" alt="Portrait 1" loading="lazy">
+        </figure>
+        <figure class="photo">
+          <img src="https://picsum.photos/seed/pt2/600/800" alt="Portrait 2" loading="lazy">
+        </figure>
+        <figure class="photo">
+          <img src="https://picsum.photos/seed/pt3/600/800" alt="Portrait 3" loading="lazy">
+        </figure>
+        <figure class="photo">
+          <img src="https://picsum.photos/seed/pt4/600/800" alt="Portrait 4" loading="lazy">
+        </figure>
+        <figure class="photo">
+          <img src="https://picsum.photos/seed/pt5/600/800" alt="Portrait 5" loading="lazy">
+        </figure>
+        <figure class="photo">
+          <img src="https://picsum.photos/seed/pt6/600/800" alt="Portrait 6" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about-inner">
+        <div class="about-text">
+          <h2>About</h2>
+          <p>
+            I'm Hasanat — a software engineer by day and photographer whenever the light is right.
+            I'm drawn to the stillness of wide landscapes and the intimacy of portrait work.
+          </p>
+          <p>
+            Whether it's a mountain at golden hour or a quiet moment between people, I look
+            for images that feel both honest and considered.
+          </p>
+          <p>
+            I'm based wherever my work takes me.
+            You can learn more about me at <a href="https://danglingpointer.net" target="_blank" rel="noopener">danglingpointer.net</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; Hasanat Kazmi &mdash; <a href="https://danglingpointer.net" target="_blank" rel="noopener">danglingpointer.net</a></p>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" aria-label="Previous">&#8249;</button>
+    <button class="lightbox-next" aria-label="Next">&#8250;</button>
+    <div class="lightbox-img-wrap">
+      <img class="lightbox-img" src="" alt="">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
